@@ -68,14 +68,4 @@ Click the button below to view and import the pre-configured API collection dire
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/34588088/2sBYHaQHoe)
 
----
-
-## 🆘 Support & Communication
-
-If you encounter any issues during the migration or experience runtime configuration errors, please initiate a discussion thread via the official cohort Slack workspace.
-
-**Access:** (Use this link to access the workspace later)
-🔗 [eca-ijse.slack.com](https://eca-ijse.slack.com)
-
----
 **Lead Architect:** Shamodha Sahan | Enterprise Cloud Architecture
